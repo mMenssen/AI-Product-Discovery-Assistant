@@ -1,0 +1,11 @@
+langchain>=1,<2
+langchain-core>=1,<2
+langchain-openai>=1,<2
+langgraph>=1,<2
+google-adk>=1.15,<2
+google-genai>=1,<2
+litellm>=1.75,<2
+pydantic>=2.10,<3
+pandas>=2.2,<3
+python-dotenv>=1,<2
+ipykernel>=6
